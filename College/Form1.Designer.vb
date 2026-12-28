@@ -33,6 +33,8 @@ Partial Class Form1
         Me.lblPassword = New System.Windows.Forms.Label()
         Me.txtPassword = New System.Windows.Forms.TextBox()
         Me.btnLogin = New System.Windows.Forms.Button()
+        Me.btnnewSignup = New System.Windows.Forms.Button()
+        Me.btnforget = New System.Windows.Forms.Button()
         Me.lblFooter = New System.Windows.Forms.Label()
 
         Me.pnlLeft.SuspendLayout()
@@ -42,6 +44,7 @@ Partial Class Form1
         ' ══════════════════════════════
         '  pnlLeft — Blue Side
         ' ══════════════════════════════
+
         Me.pnlLeft.BackColor = Color.FromArgb(31, 73, 125)
         Me.pnlLeft.Location = New Point(0, 0)
         Me.pnlLeft.Size = New Size(220, 480)
@@ -81,7 +84,7 @@ Partial Class Form1
             Me.lblWelcome, Me.lblSubtitle, Me.lblDivider,
             Me.lblUsername, Me.txtUsername,
             Me.lblPassword, Me.txtPassword,
-            Me.btnLogin, Me.lblFooter
+            Me.btnLogin, Me.btnforget, Me.lblFooter
         })
 
         ' Welcome
@@ -146,6 +149,19 @@ Partial Class Form1
         Me.btnLogin.Cursor = Cursors.Hand
         Me.btnLogin.Name = "btnLogin"
 
+
+        Me.btnSignup.Text = "CREATE ACCOUNT"
+        Me.btnSignup.Font = New Font("Segoe UI", 10, FontStyle.Bold)
+        Me.btnSignup.BackColor = Color.FromArgb(200, 200, 200)
+        Me.btnSignup.ForeColor = Color.FromArgb(31, 73, 125)
+        Me.btnSignup.FlatStyle = FlatStyle.Flat
+        Me.btnSignup.FlatAppearance.BorderSize = 1
+        Me.btnSignup.FlatAppearance.BorderColor = Color.FromArgb(31, 73, 125)
+        Me.btnSignup.Location = New Point(25, 350)
+        Me.btnSignup.Size = New Size(280, 40)
+        Me.btnSignup.Cursor = Cursors.Hand
+        Me.btnSignup.Name = "btnSignup"
+
         ' Footer
         Me.lblFooter.Text = "© 2025 College ERP. All rights reserved."
         Me.lblFooter.Font = New Font("Segoe UI", 7)
@@ -186,6 +202,7 @@ Partial Class Form1
     Friend WithEvents lblPassword As Label
     Friend WithEvents txtPassword As TextBox
     Friend WithEvents btnLogin As Button
+    Friend WithEvents btnSignup As Button
     Friend WithEvents lblFooter As Label
 
 End Class

@@ -15,12 +15,7 @@ app = Flask(__name__)
 MAX_HISTORY = 20
 conversation_store = {}
 
-# ================================================================
-#  CONFIGURATION
-#  Get FREE Groq API Key from: https://console.groq.com/keys
-#  Model: llama-3.3-70b-versatile (Best accuracy, completely free)
-# ================================================================
-GROQ_API_KEY = ""   # <-- Paste your Groq key here
+GROQ_API_KEY = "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"
 client = Groq(api_key=GROQ_API_KEY)
 
 DB_CONFIG = {
